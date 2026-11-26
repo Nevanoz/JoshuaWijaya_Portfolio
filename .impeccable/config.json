@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "createdAt": "2026-11-26T10:11:51.376Z",
+        "reason": "The existing DESIGN.md specifies Geist as the portfolio's primary family; preserve that established system while refining the interface."
+      }
+    ]
+  }
+}
